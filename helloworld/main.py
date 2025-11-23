@@ -22,5 +22,6 @@ def main(argv=None):
     parser.parse_args(argv[1:])
 
     print("Hello, world Shaibal from vs code git demo!")
+    print("Hello, This is the test branch created from vscode")
 
     return 0
